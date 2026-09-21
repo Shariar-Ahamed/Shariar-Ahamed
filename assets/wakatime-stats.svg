@@ -16,7 +16,7 @@
   <!-- Multi-Color Progress Bar -->
   <g clip-path="url(#bar-clip)">
     <rect x="25" y="52" width="445" height="8" fill="#1e1f29"/>
-    <rect x="25.00" y="52" width="202.38" height="8" fill="#707880"/><rect x="227.38" y="52" width="97.07" height="8" fill="#f1fa8c"/><rect x="324.46" y="52" width="40.50" height="8" fill="#ff79c6"/><rect x="364.96" y="52" width="35.70" height="8" fill="#8be9fd"/><rect x="400.66" y="52" width="25.64" height="8" fill="#bd93f9"/><rect x="426.29" y="52" width="9.48" height="8" fill="#50fa7b"/><rect x="435.77" y="52" width="8.32" height="8" fill="#ff5555"/><rect x="444.10" y="52" width="6.90" height="8" fill="#50fa7b"/><rect x="450.99" y="52" width="5.83" height="8" fill="#6272a4"/><rect x="456.83" y="52" width="3.52" height="8" fill="#ff5555"/><rect x="460.34" y="52" width="2.14" height="8" fill="#6272a4"/><rect x="462.48" y="52" width="1.87" height="8" fill="#6272a4"/><rect x="464.35" y="52" width="1.60" height="8" fill="#ffb86c"/><rect x="465.95" y="52" width="0.93" height="8" fill="#50fa7b"/>
+    <rect x="25.00" y="52" width="201.61" height="8" fill="#707880"/><rect x="226.61" y="52" width="97.46" height="8" fill="#f1fa8c"/><rect x="324.07" y="52" width="40.59" height="8" fill="#ff79c6"/><rect x="364.66" y="52" width="35.69" height="8" fill="#8be9fd"/><rect x="400.35" y="52" width="25.90" height="8" fill="#bd93f9"/><rect x="426.25" y="52" width="9.48" height="8" fill="#50fa7b"/><rect x="435.73" y="52" width="8.28" height="8" fill="#ff5555"/><rect x="444.01" y="52" width="6.85" height="8" fill="#50fa7b"/><rect x="450.86" y="52" width="5.96" height="8" fill="#6272a4"/><rect x="456.83" y="52" width="3.52" height="8" fill="#ff5555"/><rect x="460.34" y="52" width="2.14" height="8" fill="#6272a4"/><rect x="462.48" y="52" width="1.87" height="8" fill="#6272a4"/><rect x="464.35" y="52" width="1.60" height="8" fill="#ffb86c"/><rect x="465.95" y="52" width="0.93" height="8" fill="#50fa7b"/>
   </g>
 
   <!-- Languages Time Spent List (2 Columns) -->
@@ -31,31 +31,31 @@
     <g transform="translate(25, 104)">
       <circle cx="4" cy="-4" r="4" fill="#f1fa8c"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        JavaScript - <tspan fill="#8be9fd">239 hrs 7 mins</tspan>
+        JavaScript - <tspan fill="#8be9fd">240 hrs 54 mins</tspan>
       </text>
     </g>
     <g transform="translate(25, 126)">
       <circle cx="4" cy="-4" r="4" fill="#ff79c6"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        HTML - <tspan fill="#8be9fd">99 hrs 44 mins</tspan>
+        HTML - <tspan fill="#8be9fd">100 hrs 18 mins</tspan>
       </text>
     </g>
     <g transform="translate(25, 148)">
       <circle cx="4" cy="-4" r="4" fill="#8be9fd"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        Markdown - <tspan fill="#8be9fd">87 hrs 55 mins</tspan>
+        Markdown - <tspan fill="#8be9fd">88 hrs 11 mins</tspan>
       </text>
     </g>
     <g transform="translate(25, 170)">
       <circle cx="4" cy="-4" r="4" fill="#bd93f9"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        CSS - <tspan fill="#8be9fd">63 hrs 10 mins</tspan>
+        CSS - <tspan fill="#8be9fd">64 hrs 1 min</tspan>
       </text>
     </g>
     <g transform="translate(25, 192)">
       <circle cx="4" cy="-4" r="4" fill="#50fa7b"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        Python - <tspan fill="#8be9fd">23 hrs 18 mins</tspan>
+        Python - <tspan fill="#8be9fd">23 hrs 23 mins</tspan>
       </text>
     </g>
     <g transform="translate(25, 214)">
@@ -73,7 +73,7 @@
     <g transform="translate(25, 258)">
       <circle cx="4" cy="-4" r="4" fill="#6272a4"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        JSON - <tspan fill="#8be9fd">14 hrs 22 mins</tspan>
+        JSON - <tspan fill="#8be9fd">14 hrs 42 mins</tspan>
       </text>
     </g>
     <g transform="translate(25, 280)">
@@ -98,7 +98,7 @@
     <g transform="translate(255, 82)">
       <circle cx="4" cy="-4" r="4" fill="#ffb86c"/>
       <text x="14" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        Git Config - <tspan fill="#8be9fd">3 hrs 57 mins</tspan>
+        Git Config - <tspan fill="#8be9fd">3 hrs 58 mins</tspan>
       </text>
     </g>
     <g transform="translate(255, 104)">
