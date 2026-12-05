@@ -26,7 +26,7 @@
   <g clip-path="url(#bar-clip)">
     <!-- Base Background -->
     <rect x="25" y="65" width="300" height="8" fill="#1e1f29"/>
-    <rect x="25.0" y="65" width="169.3" height="8" fill="#ffb86c" /><rect x="194.3" y="65" width="41.3" height="8" fill="#f1fa8c" /><rect x="235.7" y="65" width="36.8" height="8" fill="#50fa7b" /><rect x="272.4" y="65" width="22.6" height="8" fill="#8be9fd" /><rect x="295.1" y="65" width="21.8" height="8" fill="#8be9fd" /><rect x="316.9" y="65" width="6.1" height="8" fill="#6272a4" /><rect x="323.0" y="65" width="2.5" height="8" fill="#ff79c6" /><rect x="325.5" y="65" width="2.5" height="8" fill="#bd93f9" /><rect x="328.0" y="65" width="2.5" height="8" fill="#ff5555" /><rect x="330.5" y="65" width="2.5" height="8" fill="#8be9fd" />
+    <rect x="25.0" y="65" width="164.5" height="8" fill="#ffb86c" /><rect x="189.5" y="65" width="41.1" height="8" fill="#50fa7b" /><rect x="230.6" y="65" width="40.9" height="8" fill="#f1fa8c" /><rect x="271.5" y="65" width="22.5" height="8" fill="#8be9fd" /><rect x="294.0" y="65" width="21.9" height="8" fill="#8be9fd" /><rect x="315.9" y="65" width="6.1" height="8" fill="#6272a4" /><rect x="322.0" y="65" width="2.5" height="8" fill="#ff79c6" /><rect x="324.5" y="65" width="2.5" height="8" fill="#8be9fd" /><rect x="327.0" y="65" width="2.5" height="8" fill="#bd93f9" /><rect x="329.5" y="65" width="2.5" height="8" fill="#ff5555" />
   </g>
 
   <!-- Languages List (2 Columns) -->
@@ -38,25 +38,25 @@
         HTML
       </text>
       <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#ffb86c" text-anchor="end">
-        56.45%
+        54.83%
       </text>
     </g>
     <g transform="translate(0, 121)">
-      <circle cx="30" cy="0" r="4" fill="#f1fa8c" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
-      <text x="42" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        JavaScript
-      </text>
-      <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#f1fa8c" text-anchor="end">
-        13.78%
-      </text>
-    </g>
-    <g transform="translate(0, 144)">
       <circle cx="30" cy="0" r="4" fill="#50fa7b" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
       <text x="42" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
         Python
       </text>
       <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#50fa7b" text-anchor="end">
-        12.25%
+        13.71%
+      </text>
+    </g>
+    <g transform="translate(0, 144)">
+      <circle cx="30" cy="0" r="4" fill="#f1fa8c" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
+      <text x="42" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
+        JavaScript
+      </text>
+      <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#f1fa8c" text-anchor="end">
+        13.63%
       </text>
     </g>
     <g transform="translate(0, 167)">
@@ -65,7 +65,7 @@
         TypeScript
       </text>
       <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#8be9fd" text-anchor="end">
-        7.54%
+        7.5%
       </text>
     </g>
     <g transform="translate(0, 190)">
@@ -74,7 +74,7 @@
         CSS
       </text>
       <text x="155" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#8be9fd" text-anchor="end">
-        7.27%
+        7.31%
       </text>
     </g>
     
@@ -84,7 +84,7 @@
         C
       </text>
       <text x="320" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#6272a4" text-anchor="end">
-        2.04%
+        2.03%
       </text>
     </g>
     <g transform="translate(0, 121)">
@@ -97,6 +97,15 @@
       </text>
     </g>
     <g transform="translate(0, 144)">
+      <circle cx="180" cy="0" r="4" fill="#8be9fd" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
+      <text x="192" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
+        Jupyter Notebook
+      </text>
+      <text x="320" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#8be9fd" text-anchor="end">
+        0.37%
+      </text>
+    </g>
+    <g transform="translate(0, 167)">
       <circle cx="180" cy="0" r="4" fill="#bd93f9" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
       <text x="192" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
         Java
@@ -105,22 +114,13 @@
         0.08%
       </text>
     </g>
-    <g transform="translate(0, 167)">
+    <g transform="translate(0, 190)">
       <circle cx="180" cy="0" r="4" fill="#ff5555" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
       <text x="192" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
         Shell
       </text>
       <text x="320" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#ff5555" text-anchor="end">
         0.07%
-      </text>
-    </g>
-    <g transform="translate(0, 190)">
-      <circle cx="180" cy="0" r="4" fill="#8be9fd" stroke="#282a36" stroke-width="1.5" filter="url(#glow)"/>
-      <text x="192" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#f8f8f2">
-        Jupyter Notebook
-      </text>
-      <text x="320" y="3.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="700" fill="#8be9fd" text-anchor="end">
-        0.04%
       </text>
     </g>
   </g>

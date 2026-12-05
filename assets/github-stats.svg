@@ -27,7 +27,7 @@
         Total Stars Earned:
       </text>
       <text x="235" y="0.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="end">
-        40
+        41
       </text>
     </g>
     <g transform="translate(25, 87.0)">
@@ -38,7 +38,7 @@
         Total Commits:
       </text>
       <text x="235" y="0.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="end">
-        2975
+        3362
       </text>
     </g>
     <g transform="translate(25, 108.0)">
@@ -49,7 +49,7 @@
         Total PRs:
       </text>
       <text x="235" y="0.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="end">
-        1
+        2
       </text>
     </g>
     <g transform="translate(25, 129.0)">
@@ -71,7 +71,7 @@
         Public Repositories:
       </text>
       <text x="235" y="0.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="end">
-        69
+        71
       </text>
     </g>
     <g transform="translate(25, 171.0)">
