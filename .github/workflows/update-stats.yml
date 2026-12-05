@@ -2,8 +2,8 @@ name: Auto Update Profile Stats & Animations
 
 on:
   schedule:
-    # Run every 6 hours at :17 UTC (off-peak minute to prevent GitHub cron drops)
-    - cron: "17 */6 * * *"
+    # Run 4 times daily at 12:00 AM, 06:00 AM, 12:00 PM, 06:00 PM BST (UTC+6)
+    - cron: "0 0,6,12,18 * * *"
   workflow_dispatch:
   push:
     branches:
